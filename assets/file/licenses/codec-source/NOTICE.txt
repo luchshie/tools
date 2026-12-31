@@ -1,0 +1,11 @@
+Local browser codec components distributed with replaceable JavaScript/WASM assets.
+libheif-js 1.23.7 (LGPL-3.0): wrapper commit 58e826020e6d52021d9351427a4c037cbc554212, libheif-emscripten build tag v1.23.7 / commit 6feffc96aca757a4aa2c10a0770ae5b98667cb14, libheif dependency commit 12a259a5882dd99d45ec5fc77e296a3b620d1e2e. The exact upstream build and dependency source are available without charge:
+https://github.com/catdad-experiments/libheif-js/tree/58e826020e6d52021d9351427a4c037cbc554212
+https://github.com/catdad-experiments/libheif-emscripten/tree/6feffc96aca757a4aa2c10a0770ae5b98667cb14
+https://github.com/strukturag/libheif/tree/12a259a5882dd99d45ec5fc77e296a3b620d1e2e
+https://github.com/strukturag/libde265/tree/v1.0.15
+libraw-wasm-nothread 1.6.0-nothread.1 (ISC wrapper, LibRaw 0.22.1 LGPL-2.1/CDDL-1.0, LittleCMS lcms2.19.1): build wrapper commit d03be9f0eb0efda42e807a87045b4ac18ad8ca98. Corresponding source and build scripts:
+https://github.com/garbarok/libraw-wasm-nothread/tree/d03be9f0eb0efda42e807a87045b4ac18ad8ca98
+https://github.com/LibRaw/LibRaw/tree/0.22.1
+https://github.com/mm2/Little-CMS/tree/lcms2.19.1
+Both provided binary codec packages are unmodified; local browser application invokes these replaceable modules through their public API. The license texts are in the parent directory. Users may replace the codec module or rebuild using its respective source and instructions.
